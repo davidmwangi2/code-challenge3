@@ -7,7 +7,7 @@ print("\n Sample Data Setup for Author, Article, and Magazine Relationships\n")
 
 # Create Authors
 author1 = Author("Carry Bradshaw")
-author2 = Author("Nathaniel Hawthorne")
+author2 = Author("David Mwangi")
 author3 = Author("Giorgio Faletti")
 
 # Create Magazines
